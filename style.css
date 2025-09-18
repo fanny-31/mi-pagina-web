@@ -1,0 +1,80 @@
+/* Fondo locochón con gradiente */
+body {
+  font-family: 'Trebuchet MS', sans-serif;
+  background: linear-gradient(135deg, #ff8a00, #e52e71, #4a00e0, #00c6ff);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+  color: #fff;
+}
+
+/* Animación del fondo */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Título */
+h1 {
+  font-weight: bold;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+  color: #fff;
+}
+
+/* Cards */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+  border-radius: 20px;
+  transition: all 0.4s ease-in-out;
+  color: #fff;
+}
+
+/* Efecto hover en card */
+.card:hover {
+  transform: scale(1.05) rotate(-1deg);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Imagen de las cards */
+.card-img-top {
+  border-radius: 20px 20px 0 0;
+  max-height: 200px;
+  object-fit: cover;
+}
+
+/* Botones personalizados */
+.btn-success {
+  background: linear-gradient(45deg, #00ff87, #60efff);
+  border: none;
+  color: #000;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+.btn-danger {
+  background: linear-gradient(45deg, #ff0844, #ffb199);
+  border: none;
+  color: #000;
+  font-weight: bold;
+  transition: transform 0.2s ease;
+}
+
+/* Efecto hover botones */
+.btn-success:hover,
+.btn-danger:hover {
+  transform: scale(1.1);
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+}
+
+/* Texto dentro de las cards */
+.card-title {
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
+}
+
+.card-text {
+  font-size: 1rem;
+}
