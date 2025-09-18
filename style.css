@@ -1,80 +1,82 @@
-/* Fondo locochón con gradiente */
-body {
-  font-family: 'Trebuchet MS', sans-serif;
-  background: linear-gradient(135deg, #ff8a00, #e52e71, #4a00e0, #00c6ff);
-  background-size: 400% 400%;
-  animation: gradientBG 12s ease infinite;
-  color: #fff;
+/* ================= PALETA DE COLORES ================= */
+
+/* Navbar */
+.navbar {
+  background-color: #4d9daf !important;
+}
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: #fee9b0 !important;
+}
+.navbar .btn-outline-light {
+  border-color: #fee9b0;
+  color: #fee9b0;
+}
+.navbar .btn-outline-light:hover {
+  background-color: #fee9b0;
+  color: #4d9daf;
 }
 
-/* Animación del fondo */
-@keyframes gradientBG {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
+/* Botones principales */
+.btn-primary {
+  background-color: #4d9daf;
+  border-color: #4d9daf;
+}
+.btn-primary:hover {
+  background-color: #3b7f90;
+  border-color: #3b7f90;
+}
+/* Acordeón */
+.accordion-button {
+  background-color: #fee9b0;
+  color: #4d9daf;
+}
+.accordion-button:not(.collapsed) {
+  background-color: #4d9daf;
+  color: #fee9b0;
 }
 
-/* Título */
-h1 {
-  font-weight: bold;
-  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
-  color: #fff;
+/* Modal */
+.modal-content {
+  border: 2px solid #4d9daf;
 }
 
-/* Cards */
-.card {
-  background: rgba(255, 255, 255, 0.1);
-  backdrop-filter: blur(8px);
-  border-radius: 20px;
-  transition: all 0.4s ease-in-out;
-  color: #fff;
+/* Collapse */
+.card-body {
+  background-color: #fee9b0;
+  color: #4d9daf;
 }
 
-/* Efecto hover en card */
-.card:hover {
-  transform: scale(1.05) rotate(-1deg);
-  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
-  background: rgba(255, 255, 255, 0.2);
+/* Footer */
+footer {
+  background-color: #4d9daf;
+  color: #fee9b0;
 }
 
-/* Imagen de las cards */
-.card-img-top {
-  border-radius: 20px 20px 0 0;
-  max-height: 200px;
-  object-fit: cover;
+/* Offcanvas */
+.offcanvas {
+  background-color: #fee9b0;
+  color: #4d9daf;
+}
+.offcanvas .btn-primary {
+  background-color: #4d9daf;
+  color: #fee9b0;
 }
 
-/* Botones personalizados */
-.btn-success {
-  background: linear-gradient(45deg, #00ff87, #60efff);
-  border: none;
-  color: #000;
-  font-weight: bold;
-  transition: transform 0.2s ease;
+.responsive-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns:1fr; 
 }
 
-.btn-danger {
-  background: linear-gradient(45deg, #ff0844, #ffb199);
-  border: none;
-  color: #000;
-  font-weight: bold;
-  transition: transform 0.2s ease;
+@media (min-width: 768px) {
+  .responsive-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
-/* Efecto hover botones */
-.btn-success:hover,
-.btn-danger:hover {
-  transform: scale(1.1);
-  box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
-}
-
-/* Texto dentro de las cards */
-.card-title {
-  font-size: 1.3rem;
-  font-weight: bold;
-  text-shadow: 1px 1px 5px rgba(0,0,0,0.6);
-}
-
-.card-text {
-  font-size: 1rem;
+@media (min-width: 992px) {
+  .responsive-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
